@@ -1,0 +1,9 @@
+# Google credentials and tokens: NEVER uploaded to the repo.
+credentials.json
+token.pickle
+# Registries generated on every run.
+.downloaded.json
+errors.txt
+# Downloaded course material folders.
+Classroom/
+Downloads/
